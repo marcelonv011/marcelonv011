@@ -6,13 +6,7 @@
 
 ### Tecnologías con las que trabajo
 
-```yaml
-backend:  Java · Spring Boot · Node.js
-frontend: React · TypeScript · React Native
-datos:    PostgreSQL · MongoDB · Firebase
-cloud:    AWS · Azure · Docker · Kubernetes
-entrega:  Terraform · Ansible · GitHub Actions
-```
+![Mis tecnologías: Java, Spring Boot, React, TypeScript, PostgreSQL, AWS, Azure, Docker, Kubernetes, Terraform y Ansible](./assets/terminal.svg)
 
 ### Proyectos de mis repositorios
 
