@@ -6,7 +6,7 @@
 
 ### Tecnologías con las que trabajo
 
-![Mis tecnologías: Java, Spring Boot, React, TypeScript, PostgreSQL, AWS, Azure, Docker, Kubernetes, Terraform y Ansible](./assets/terminal.svg)
+![Mis tecnologías: Java, Spring Boot, React, TypeScript, PostgreSQL, AWS, Azure, Docker, Kubernetes, Terraform y Ansible](./assets/terminal-clasica.svg)
 
 ### Proyectos de mis repositorios
 
