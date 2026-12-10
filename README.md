@@ -1,47 +1,26 @@
-## Bienvenidos a mi perfil <strong></strong>
+# Marcelo Nicolás Luján Villalba
 
-<img src="https://raw.githubusercontent.com/MicaelliMedeiros/micaellimedeiros/master/image/computer-illustration.png" min-width="400px" max-width="400px" width="400px" align="right" alt="Computadora">
+**Ingeniero de software · UniAmérica, Foz do Iguaçu**
 
-<p align="left"> 
-  Mi nombre es Marcelo Nicolas Villalba.
-<br>
-  Actualmente estudiante de <strong>Ingeniería de Software </strong>  en la Universidad Uniamerica de Foz Do Iguacu, Brasil.
-<br>
-Siempre con ganas de seguir aprendiendo sobre las diferentes tecnologías.
-</p>
+Me gusta construir una aplicación de punta a punta: diseñar la interfaz, definir cómo se comunica con la API y automatizar su despliegue. Trabajo principalmente con **Java, Spring Boot, React y PostgreSQL**.
 
-## 🚀 Mis Skills
+**[Explorá mi portafolio en español o português →](https://mnicolaspersonal.netlify.app/)** · [LinkedIn](https://www.linkedin.com/in/marcelo-nicolas-villalba-83bb16269/) · [Correo](mailto:marcelonv011@gmail.com)
 
-<code><img height="32" src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/ISO_C%2B%2B_Logo.svg/1822px-ISO_C%2B%2B_Logo.svg.png" alt="c++"/></code>
-<code><img height="32" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/javascript/javascript.png" alt="Javascript"/></code>
-<code><img height="32" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/html/html.png" alt="HTML5"/></code>
-<code><img height="32" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/css/css.png" alt="CSS"/></code>
-<code><img height="32" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/react/react.png" alt="React"/></code>
-<code><img height="32" src="https://storage.googleapis.com/moravio-web/media/react_native_e0c7e12161/react_native_e0c7e12161.png" alt="React Native"/></code>
-<code><img height="32" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/postgresql/postgresql.png" alt="PostegreSQL"/></code>
-<code><img height="35" src="https://brandslogos.com/wp-content/uploads/images/large/java-logo-1.png" alt="Java"/></code>
+## Proyectos seleccionados
 
+| Proyecto | Qué construimos | Tecnologías |
+| --- | --- | --- |
+| [LinkNix](https://github.com/marcelonv011/linknix_api) · [Dashboard](https://linknix.vercel.app/) | Con Lilian Castanha desarrollamos una API y un panel para comparar cómo distintos modelos de lenguaje clasifican tickets de soporte. | Java 21, Spring Boot, PostgreSQL |
+| [ConectCity](https://iguapp.vercel.app/) · [Código](https://github.com/marcelonv011/iguapp) | Portal de Iguazú para encontrar empleos, alquileres y comercios. Integré las suscripciones con Mercado Pago y los pedidos para restaurantes. | React, Firebase, Node.js, Express |
+| [Copa Kenia](https://github.com/marcelonv011/copakenianew) | Sitio para seguir los partidos de básquet, consultar las posiciones por grupo y ver los cruces de playoffs. | React, Firebase, TanStack Query |
+| [Fightclub](https://github.com/Sono-backdoend/fightclub) | Automatizamos la entrega de contenedores en AWS y desplegamos la aplicación en un clúster local con réplicas y almacenamiento persistente. | EC2, ECR, IAM, GitHub Actions, Kubernetes |
+| [Consumidor.gov.br](https://github.com/marcelonv011/dashboardtratamento) · [Tablero](https://marcelonv011-dashboardtratamento-app-suv5rv.streamlit.app/) | Analizamos 307.117 reclamos y construimos indicadores de resolución, satisfacción y tiempos de respuesta por estado y segmento. | pandas, Streamlit, Matplotlib, Seaborn |
 
----
+También trabajé en [autenticación con Keycloak para StagEase](https://github.com/StagEase/stagease_api) y en [infraestructura de Azure con Terraform y Ansible](https://github.com/marcelonv011/todo-app).
 
-<p align="left">
-  🦄 DevOps: <strong> Git, GitHub</strong>
-</p>
-<p align="left">
-  💼 Herramientas de desenvolvimiento: <strong>IntelliJ IDEA, Visual Studio Code, Expo(App), PgAdmin4 </strong>
-</p>
+## Investigación
 
-<p align="left">
-  💌 Donde encontrarme:
-</p>
+- **★ Revista Pleiade.** Participé como autor en una publicación científica. [Leer el artículo](https://pleiade.uniamerica.br/index.php/pleiade/article/view/1271)
+- **Aksor.** Con mi equipo diseñamos y validamos un sistema de asistencia con códigos QR dinámicos. Nuestro trabajo se publicó en los anales de la XIII Mostra de UniAmérica. [Leer la publicación, pág. 95](https://uniamerica.br/doc-anais/anais-da-xiii-mostra.pdf#page=98)
 
-<p align="left">
-  <a href="mailto:marcelonv011@gmail.com" alt="Gmail">
-  <img src="https://img.shields.io/badge/-Gmail-FF0000?style=flat-square&labelColor=FF0000&logo=gmail&logoColor=white&link=marcelonv011@gmail.com" /></a>
-
-  <a href="https://www.linkedin.com/in/marcelo-nicolas-villalba-83bb16269/" alt="Linkedin">
-  <img src="https://img.shields.io/badge/-Linkedin-0e76a8?style=flat-square&logo=Linkedin&logoColor=white&link=LINK-DO-SEU-LINKEDIN" /></a>
-
-  <a href="https://www.instagram.com/mnicolas11/" alt="Instagram">
-  <img src="https://img.shields.io/badge/-Instagram-DF0174?style=flat-square&labelColor=DF0174&logo=instagram&logoColor=white&link=LINK-DO-SEU-INSTAGRAM"/></a>
-</p>  
+[Instagram](https://www.instagram.com/mnicolas11/)
