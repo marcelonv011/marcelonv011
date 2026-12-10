@@ -1,4 +1,4 @@
-"""Render the public contribution calendar as a blue animated snake."""
+"""Render the public contribution calendar as a green animated snake."""
 from datetime import date, timedelta
 from html.parser import HTMLParser
 from pathlib import Path
@@ -22,7 +22,7 @@ def render(days):
         raise ValueError("Incomplete contribution calendar")
     first = min(days)
     origin = first - timedelta(days=(first.weekday() + 1) % 7)
-    palette = ["#203549", "#265682", "#377fb0", "#54b2d1", "#91e5eb"]
+    palette = ["#26352c", "#205732", "#298144", "#43af55", "#7adb76"]
     food = set()
     cells = []
     for day, level in sorted(days.items()):
@@ -53,10 +53,10 @@ def render(days):
         fraction = min(.999,step/(len(route)-1))
         cells.append(f'<rect x="{x*15+4}" y="{y*15+4}" width="12" height="12" rx="3" fill="{palette[0]}" opacity="0"><animate attributeName="opacity" values="0;1;1" keyTimes="0;{fraction:.5f};1" calcMode="discrete" dur="{duration}s" repeatCount="indefinite"/></rect>')
     for i in reversed(range(5)):
-        color = "#e4ffff" if i == 0 else "#54cfd8"
+        color = "#b1ff86" if i == 0 else "#45de55"
         cells.append(f'<rect x="-5" y="-5" width="10" height="10" rx="4" fill="{color}"><animateMotion path="{path}" dur="{duration}s" begin="{i*.1}s" repeatCount="indefinite"/></rect>')
     width = ((max(days)-origin).days//7+1)*15+6
-    return f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {width} 111"><title>Contribuciones públicas de Marcelo</title><rect width="100%" height="100%" rx="6" fill="#102335"/>'+''.join(cells)+'</svg>'
+    return f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {width} 111"><title>Contribuciones públicas de Marcelo</title><rect width="100%" height="100%" rx="6" fill="#101b14"/>'+''.join(cells)+'</svg>'
 
 if __name__ == "__main__":
     parser = Calendar()
