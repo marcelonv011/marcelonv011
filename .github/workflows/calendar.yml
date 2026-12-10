@@ -1,0 +1,20 @@
+name: Actualizar calendario de contribuciones
+on:
+  schedule:
+    - cron: '27 5 * * 1'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  calendar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 scripts/contributions.py
+      - name: Guardar los cambios del calendario
+        run: |
+          git add assets/contributions.svg
+          if ! git diff --cached --quiet; then
+            git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -m "Actualizar calendario público"
+            git push
+          fi
